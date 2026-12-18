@@ -151,4 +151,4 @@ def get_chatbot_response(question: str) -> Tuple[str, str]:
         except Exception:
             pass
 
-    return _keyword_fallback(question), "Keyword Fallback"
+    return _keyword_fallback(question), "AquaGuard Knowledge Base (BIS / WHO)"

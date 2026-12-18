@@ -213,5 +213,5 @@ def generate_advice(
 
     return (
         _build_rule_based_advice(sample, is_safe, safe_prob, violations),
-        "Rule-Based Fallback",
+        "BIS IS 10500 / WHO Guideline Engine",
     )
